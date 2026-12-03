@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SupplyChainIQ | Inventory Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js is used to create the charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">
+            SupplyChain<span>IQ</span>
+        </div>
+
+        <nav>
+            <a href="#inventory">Inventory Management</a>
+            <a href="#analysis">Analysis</a>
+            <a href="#database">Database Management</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Introduction -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">SMART INVENTORY SYSTEM</p>
+
+            <h1>SupplyChainIQ</h1>
+
+            <p>
+                A simple inventory management system designed to monitor
+                stock levels, analyze inventory performance, and organize
+                supply chain information.
+            </p>
+
+            <a href="#inventory" class="button">
+                Explore Dashboard
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Inventory Management -->
+    <section id="inventory" class="section">
+
+        <div class="section-heading">
+
+            <p class="section-label">OVERVIEW</p>
+
+            <h2>Inventory Management</h2>
+
+            <p>
+                Monitor inventory quantities and identify stock conditions.
+            </p>
+
+        </div>
+
+
+        <!-- Inventory Cards -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total Inventory</p>
+                <h3>219,300</h3>
+                <span>Units in inventory</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Healthy Stock</p>
+                <h3>135,104</h3>
+                <span>Available stock</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Below Reorder</p>
+                <h3>61,539</h3>
+                <span>Requires replenishment</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Critical Stock</p>
+                <h3>9,874</h3>
+                <span>Needs attention</span>
+            </div>
+
+        </div>
+
+
+        <!-- Inventory Table -->
+        <div class="content-card">
+
+            <h3>Inventory Status</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Warehouse</th>
+                            <th>Stock Units</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Mumbai</td>
+                            <td>42,500</td>
+                            <td><span class="status healthy">Healthy</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Delhi</td>
+                            <td>38,200</td>
+                            <td><span class="status warning">Reorder</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Bangalore</td>
+                            <td>51,600</td>
+                            <td><span class="status healthy">Healthy</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Hyderabad</td>
+                            <td>29,800</td>
+                            <td><span class="status critical">Critical</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>Kolkata</td>
+                            <td>57,200</td>
+                            <td><span class="status healthy">Healthy</span></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Analysis -->
+    <section id="analysis" class="section alternate">
+
+        <div class="section-heading">
+
+            <p class="section-label">DATA INSIGHTS</p>
+
+            <h2>Analysis</h2>
+
+            <p>
+                Visual representation of inventory and procurement data.
+            </p>
+
+        </div>
+
+
+        <!-- Charts -->
+        <div class="charts-grid">
+
+            <div class="chart-card">
+
+                <h3>Inventory Distribution</h3>
+
+                <p class="chart-description">
+                    Distribution of inventory according to stock condition.
+                </p>
+
+                <div class="chart-container">
+                    <canvas id="inventoryChart"></canvas>
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h3>Procurement Overview</h3>
+
+                <p class="chart-description">
+                    Comparison of received and pending procurement.
+                </p>
+
+                <div class="chart-container">
+                    <canvas id="procurementChart"></canvas>
+                </div>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <h3>Warehouse Stock</h3>
+
+                <p class="chart-description">
+                    Stock quantity available across warehouses.
+                </p>
+
+                <div class="chart-container">
+                    <canvas id="warehouseChart"></canvas>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Analysis Insights -->
+        <div class="insights-card">
+
+            <h3>Key Insights</h3>
+
+            <ul>
+                <li>Healthy stock represents the largest inventory category.</li>
+                <li>Critical stock requires immediate attention.</li>
+                <li>Warehouse stock levels vary across locations.</li>
+                <li>Procurement data helps monitor incoming supplies.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- Database Management -->
+    <section id="database" class="section">
+
+        <div class="section-heading">
+
+            <p class="section-label">DATA STRUCTURE</p>
+
+            <h2>Database Management</h2>
+
+            <p>
+                Visual representation of the database structure and relationships.
+            </p>
+
+        </div>
+
+
+        <!-- Database Images -->
+        <div class="image-grid">
+
+            <div class="image-card">
+
+                <h3>Inventory ER Diagram</h3>
+
+                <p>Relationship between inventory-related entities.</p>
+
+                <a href="docs/dbms/erd-inventory.png" target="_blank">
+                    <img
+                        src="docs/dbms/erd-inventory.png"
+                        alt="Inventory Entity Relationship Diagram">
+                </a>
+
+                <span class="image-note">Click image to enlarge</span>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <h3>Procurement ER Diagram</h3>
+
+                <p>Structure of procurement and supplier information.</p>
+
+                <a href="docs/dbms/erd-procurement.png" target="_blank">
+                    <img
+                        src="docs/dbms/erd-procurement.png"
+                        alt="Procurement Entity Relationship Diagram">
+                </a>
+
+                <span class="image-note">Click image to enlarge</span>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <h3>Event Impact ER Diagram</h3>
+
+                <p>Database relationships related to supply chain events.</p>
+
+                <a href="docs/dbms/erd-event-impact.png" target="_blank">
+                    <img
+                        src="docs/dbms/erd-event-impact.png"
+                        alt="Event Impact Entity Relationship Diagram">
+                </a>
+
+                <span class="image-note">Click image to enlarge</span>
+
+            </div>
+
+
+            <div class="image-card">
+
+                <h3>Database Normalisation</h3>
+
+                <p>Visual explanation of database normalisation.</p>
+
+                <a href="docs/dbms/normalisation.png" target="_blank">
+                    <img
+                        src="docs/dbms/normalisation.png"
+                        alt="Database Normalisation Diagram">
+                </a>
+
+                <span class="image-note">Click image to enlarge</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>SupplyChainIQ</h3>
+
+        <p>Inventory Management System</p>
+
+        <p class="footer-small">
+            IZHAN-SCU125071
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
